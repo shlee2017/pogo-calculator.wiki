@@ -1,0 +1,1 @@
+Helps calculate a Pokemon's CP after evolving.
